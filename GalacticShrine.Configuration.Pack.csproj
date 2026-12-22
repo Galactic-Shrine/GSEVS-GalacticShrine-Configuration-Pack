@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFrameworks>$(Frameworks)</TargetFrameworks>
+    <Product>$(AssemblyName.Replace("GalacticShrine",  $(Authors)).Replace(".",  " ")) $(Product)</Product>
+    <AssemblyTitle>$(Product)</AssemblyTitle>
+    <AssemblyVersion>1.0.0.7</AssemblyVersion>
+    <FileVersion>$(AssemblyVersion)</FileVersion>
+    <Version>$(AssemblyVersion)</Version>
+    <Nullable>enable</Nullable>
+    <Configurations>Debug;Patch Correctif;Minor;Major;Release</Configurations>
+    <PackageLicenseFile>LICENSE.md</PackageLicenseFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="..\..\..\LICENSE.md">
+      <Pack>True</Pack>
+      <PackagePath>\</PackagePath>
+    </None>
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\GalacticShrine.Configuration\GalacticShrine.Configuration.csproj" />
+    <ProjectReference Include="..\GalacticShrine.Pack\GalacticShrine.Pack.csproj" />
+    <ProjectReference Include="..\GalacticShrine\GalacticShrine.csproj" />
+  </ItemGroup>
+
+</Project>
