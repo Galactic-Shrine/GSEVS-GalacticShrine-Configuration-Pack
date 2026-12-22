@@ -12,8 +12,6 @@ Repository: `GSEVS-GalacticShrine-Configuration-Pack`
 
 Connects GsC configuration documents with GsP pack manifests.
 
-**Status:** Pending GSEVS transfer. Source has not been published.
-
 **Project credit:** ⋞Galactic-Shrine⋟.
 
 ## Documentation
